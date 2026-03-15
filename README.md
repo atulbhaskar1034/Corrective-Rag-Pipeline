@@ -8,6 +8,8 @@ This approach ensures the generated answers are accurate, grounded in reliable c
 
 ![System Architecture Diagram Placeholder](https://via.placeholder.com/800x400.png?text=System+Architecture+Diagram+Goes+Here)
 
+![Data Flow Diagram Placeholder](https://via.placeholder.com/800x400.png?text=Data+Flow+Diagram+Goes+Here)
+
 The entire workflow is modeled as a state machine using `langgraph.graph.StateGraph`. The pipeline transitions through multiple nodes as outlined below:
 
 ### 1. Retrieval Node (`retrieve`)
