@@ -6,7 +6,7 @@ This approach ensures the generated answers are accurate, grounded in reliable c
 
 ## System Architecture & Flow
 
-![System Architecture Diagram Placeholder](https://via.placeholder.com/800x400.png?text=System+Architecture+Diagram+Goes+Here)
+<img width="886" height="618" alt="Image" src="https://github.com/user-attachments/assets/cf76d867-9c31-4a17-939c-84d02ff368ab" />
 
 ![Data Flow Diagram Placeholder](https://via.placeholder.com/800x400.png?text=Data+Flow+Diagram+Goes+Here)
 
