@@ -8,7 +8,7 @@ This approach ensures the generated answers are accurate, grounded in reliable c
 
 <img width="886" height="618" alt="Image" src="https://github.com/user-attachments/assets/cf76d867-9c31-4a17-939c-84d02ff368ab" />
 
-![Data Flow Diagram Placeholder](https://via.placeholder.com/800x400.png?text=Data+Flow+Diagram+Goes+Here)
+<img width="433" height="737" alt="Image" src="https://github.com/user-attachments/assets/55a8cab4-d18f-4f7a-be78-b2e54ba7cede" />
 
 The entire workflow is modeled as a state machine using `langgraph.graph.StateGraph`. The pipeline transitions through multiple nodes as outlined below:
 
